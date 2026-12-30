@@ -3,6 +3,7 @@ import { Inter, Fira_Code, Barlow, Barlow_Condensed } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import MotionProvider from "@/components/motion/MotionProvider";
+import { SITE_URL, openGraph } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -31,10 +32,14 @@ const barlowCondensed = Barlow_Condensed({
   display: "swap",
 });
 
+const title = "Arrashi Satyadi | Network & AIoT Engineer";
+const description =
+  "Bridging the gap between scalable enterprise network infrastructure and advanced autonomous aerial/IoT systems.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://volkovindustry.online"),
-  title: "Arrashi Satyadi | Network & AIoT Engineer",
-  description: "Bridging the gap between scalable enterprise network infrastructure and advanced autonomous aerial/IoT systems.",
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
   keywords: [
     "Arrashi Satyadi",
     "Network Engineer",
@@ -49,28 +54,14 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Arrashi Satyadi" }],
   creator: "Arrashi Satyadi",
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "/",
-    title: "Arrashi Satyadi | Network & AIoT Engineer",
-    description: "Bridging the gap between scalable enterprise network infrastructure and advanced autonomous aerial/IoT systems.",
-    siteName: "Arrashi Satyadi Portfolio",
-    images: [
-      {
-        url: "/og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Arrashi Satyadi — Network & AIoT Engineer",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Arrashi Satyadi | Network & AIoT Engineer",
-    description: "Bridging the gap between scalable enterprise network infrastructure and advanced autonomous aerial/IoT systems.",
-    images: ["/og.jpg"],
-  },
+  openGraph: openGraph({
+    title,
+    description,
+    path: "/",
+    image: "/og.jpg",
+    imageAlt: "Arrashi Satyadi — Network & AIoT Engineer",
+  }),
+  twitter: { card: "summary_large_image" },
   robots: {
     index: true,
     follow: true,

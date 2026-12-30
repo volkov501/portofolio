@@ -258,7 +258,7 @@ export const defaultPortfolioData: PortfolioData = {
       badgeColor: "text-primary bg-primary/10 border-primary/30",
       iconColor: "primary",
       highlight: false,
-      liveUrl: "https://cam.volkovindustry.online",
+      liveUrl: "#",
       image: "/projects/body-cam.jpg",
       images: [
         "/projects/body-cam.jpg",

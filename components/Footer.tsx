@@ -1,6 +1,5 @@
-"use client";
-
 import { Mail, Phone, MapPin, MessageCircle } from "lucide-react";
+import { GITHUB_URL, LINKEDIN_URL } from "@/lib/site";
 import RevealText from "./motion/RevealText";
 
 const WHATSAPP_URL =
@@ -24,7 +23,7 @@ export default function Footer() {
 
             <div className="flex gap-4">
               <a
-                href="https://www.linkedin.com/in/arrashi-satyadi-476918241/"
+                href={LINKEDIN_URL}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -35,7 +34,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://github.com/volkov501"
+                href={GITHUB_URL}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"

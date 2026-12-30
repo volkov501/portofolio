@@ -5,6 +5,7 @@ import { ArrowRight, ChevronDown, Download, FileText } from "lucide-react";
 import type { HeroData } from "@/lib/defaultData";
 import ResumeModal from "./ResumeModal";
 import CountUp from "./motion/CountUp";
+import Photo from "./Photo";
 
 export default function Hero({ data }: { data: HeroData }) {
   const [text, setText] = useState("");
@@ -43,11 +44,13 @@ export default function Hero({ data }: { data: HeroData }) {
     <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-black font-[family-name:var(--font-barlow)]">
       {/* Full-bleed photo: slow settle on load, slower drift on scroll (parallax) */}
       <div className="absolute inset-0 sx-parallax" aria-hidden="true">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Photo
           src="/hero-bg.jpg"
           alt=""
-          className="w-full h-full object-cover object-center opacity-90 sx-hero-settle"
+          sizes="100vw"
+          quality={90}
+          preload
+          className="object-cover object-center opacity-90 sx-hero-settle"
         />
       </div>
       <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black to-transparent pointer-events-none" />

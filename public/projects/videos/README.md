@@ -21,7 +21,6 @@ atau minta Claude yang mengisinya.
 
 ## Video yang sudah dipasang
 
-- `ugv-crawler-field-test.mp4`: uji lapangan Tactical UGV Crawler (19 detik, vertikal 1080×1920).
-  Sudah di-*faststart* (indeks video dipindah ke depan) supaya langsung bisa diputar sebelum
-  seluruh file terunduh. Ukurannya 43 MB; kalau mau lebih ringan di data seluler, upload ke
-  YouTube lalu ganti link-nya.
+- `ugv-crawler-field-test.mp4`: uji lapangan Tactical UGV Crawler (19 detik, vertikal 720×1280, ±9 MB).
+  Dikompres dari rekaman asli 1080×1920 (41 MB, masih ada di riwayat git sebelum kompresi) dan sudah
+  di-*faststart*, jadi langsung bisa diputar sebelum seluruh file terunduh.

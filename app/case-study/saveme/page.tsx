@@ -4,11 +4,23 @@ import { ArrowLeft, Camera, ChevronRight } from "lucide-react";
 import Footer from "@/components/Footer";
 import RevealText from "@/components/motion/RevealText";
 import CountUp from "@/components/motion/CountUp";
+import { openGraph } from "@/lib/site";
+
+const title = "SaveMe! AI Server Infrastructure — Case Study | Arrashi Satyadi";
+const description =
+  "How a 4-server on-premise stack with an NVIDIA H200 NVL AI node was sized, designed and procured for 100K–150K active users.";
 
 export const metadata: Metadata = {
-  title: "SaveMe! AI Server Infrastructure — Case Study | Arrashi Satyadi",
-  description:
-    "How a 4-server on-premise stack with an NVIDIA H200 NVL AI node was sized, designed and procured for 100K–150K active users.",
+  title,
+  description,
+  alternates: { canonical: "/case-study/saveme" },
+  openGraph: openGraph({
+    title,
+    description,
+    path: "/case-study/saveme",
+    image: "/og-saveme.jpg",
+    imageAlt: "SaveMe! AI Server Infrastructure — case study by Arrashi Satyadi",
+  }),
 };
 
 // Drop the real topology diagram into public/projects/ (e.g. saveme-topology.jpg), then set its path here.

@@ -1,4 +1,5 @@
 // app/api/portfolio/route.ts
+import { revalidatePath } from "next/cache";
 import { getPortfolioData, savePortfolioData } from "@/lib/portfolioData";
 import { isAuthorized } from "@/lib/adminAuth";
 import type { PortfolioData } from "@/lib/defaultData";
@@ -17,6 +18,7 @@ export async function POST(request: Request) {
   try {
     const body: PortfolioData = await request.json();
     savePortfolioData(body);
+    revalidatePath("/"); // the home page is prerendered from this data
     return Response.json({ success: true });
   } catch (err) {
     console.error("[api/portfolio] Save error:", err);

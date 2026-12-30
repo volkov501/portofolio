@@ -8,6 +8,7 @@ import type { Project } from "@/lib/defaultData";
 import { parseVideo } from "@/lib/video";
 import SectionHeading from "./SectionHeading";
 import VideoModal from "./VideoModal";
+import Photo from "./Photo";
 
 interface GalleryState {
   isOpen: boolean;
@@ -161,12 +162,11 @@ export default function Projects({ data }: { data: Project[] }) {
                       title={hasImages ? "Click to expand gallery" : "Play video"}
                     >
                       {coverImage ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img
+                        <Photo
                           src={coverImage}
                           alt={project.title}
-                          loading="lazy"
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                          className="object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                       ) : (
                         <video
@@ -341,7 +341,7 @@ export default function Projects({ data }: { data: Project[] }) {
                   </h4>
                 </div>
                 <div className="flex items-center gap-4">
-                  <span className="sx-eyebrow text-white/70">
+                  <span className="sx-eyebrow text-white/70 whitespace-nowrap">
                     {gallery.currentIndex + 1} / {gallery.images.length}
                   </span>
                   <button
@@ -355,12 +355,13 @@ export default function Projects({ data }: { data: Project[] }) {
               </div>
 
               {/* Main Photo Display */}
-              <div className="relative flex-1 min-h-[320px] max-h-[65vh] flex items-center justify-center overflow-hidden bg-night-soft border border-hairline">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+              <div className="relative h-[50vh] sm:h-[65vh] min-h-[320px] shrink overflow-hidden bg-night-soft border border-hairline">
+                <Photo
                   src={gallery.images[gallery.currentIndex]}
                   alt={`${gallery.projectTitle} - photo ${gallery.currentIndex + 1}`}
-                  className="w-full h-full object-contain max-h-[65vh]"
+                  sizes="(min-width: 1024px) 1024px, 100vw"
+                  loading="eager"
+                  className="object-contain"
                 />
 
                 {/* Left / Right Nav Arrows */}
@@ -407,8 +408,7 @@ export default function Projects({ data }: { data: Project[] }) {
                           : "border-hairline opacity-50 hover:opacity-100"
                       }`}
                     >
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={img} alt={`Thumbnail ${i + 1}`} className="w-full h-full object-cover" />
+                      <Photo src={img} alt={`Thumbnail ${i + 1}`} sizes="80px" className="object-cover" />
                     </button>
                   ))}
                 </div>
