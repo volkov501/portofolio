@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const TOPOLOGY_IMAGE: string | null = null;
 
 const facts = [
-  { label: "Role", value: "IoT Engineer & Server Manager" },
+  { label: "Role", value: "Server Manager & AIoT Engineer" },
   { label: "Company", value: "Mitra Teknologi Gemilang" },
   { label: "Year", value: "2026" },
   { label: "Status", value: "Vendor RFQ" },

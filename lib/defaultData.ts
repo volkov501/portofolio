@@ -136,7 +136,7 @@ export const defaultPortfolioData: PortfolioData = {
 
   about: {
     paragraphs: [
-      "I'm a <primary>Network & IT Infrastructure Engineer</primary> based in South Jakarta with 3+ years of hands-on experience across enterprise server administration, Cisco networking, virtualization, containers, and AIoT systems. I currently work as <primary>IoT Engineer & Server Manager</primary> at Mitra Teknologi Gemilang.",
+      "I'm a <primary>Network & IT Infrastructure Engineer</primary> based in South Jakarta with 3+ years of hands-on experience across enterprise server administration, Cisco networking, virtualization, containers, and AIoT systems. I currently work as <primary>Server Manager & AIoT Engineer</primary> at Mitra Teknologi Gemilang.",
       "My work spans from managing <secondary>10+ IBM enterprise servers</secondary> and deploying <secondary>50+ VMs</secondary> on VMware ESXi/Proxmox, to designing the <primary>on-premise AI server infrastructure</primary> for the SaveMe! platform — four dedicated servers, including an NVIDIA H200 GPU node, sized for 100,000–150,000 active users and built to scale.",
       "On the frontier side, I engineer <secondary>autonomous drone systems</secondary> using ArduPilot/MAVLink for real-time crowd monitoring, and build embedded AIoT devices that bridge physical sensors with centralized cloud infrastructure.",
       "I hold <primary>three BNSP national certifications</primary> in network engineering and system administration (2022–2026) and a TOEIC score of <primary>770/990</primary>. I graduated from Gunadarma University with a Bachelor's in Computer Systems (GPA 3.89/4.00, full scholarship) and am now pursuing a <primary>Master's in Electrical Engineering (Information Technology)</primary> at Gunadarma.",
@@ -159,7 +159,7 @@ export const defaultPortfolioData: PortfolioData = {
     {
       company: "Mitra Teknologi Gemilang (MTG)",
       location: "Depok, Indonesia",
-      role: "IoT Engineer & Server Manager",
+      role: "Server Manager & AIoT Engineer",
       type: "Contract",
       period: "Jan 2026 – Present",
       color: "primary",
@@ -467,9 +467,9 @@ export const defaultPortfolioData: PortfolioData = {
       school: "Gunadarma University",
       location: "Depok, Indonesia",
       degrees: [
-        { level: "S2 — Master of Electrical Engineering (Information Technology)", period: "2026 – Present", gpa: null },
-        { level: "S1 — Bachelor of Computer System", period: "Sep 2022 – Sep 2026", gpa: "3.89 / 4.00" },
-        { level: "D3 — Diploma, Computer System", period: "Sep 2022 – Aug 2025", gpa: "3.89 / 4.00" },
+        { level: "S2 — Master of Electrical Engineering (Information Technology)", period: "Sep 2026 – Sep 2028 (Expected)", gpa: null },
+        { level: "S1 — Bachelor of Computer System", period: "Sep 2025 – Sep 2026", gpa: "3.89 / 4.00" },
+        { level: "D3 — Diploma, Computer System", period: "Sep 2022 – Sep 2025", gpa: "3.89 / 4.00" },
       ],
       highlight: "Full Scholarship Recipient",
       color: "primary",
